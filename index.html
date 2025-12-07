@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VPP Tân Bình - Bio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-bg: #f4f6f8;
+            --header-color: #4a75e6; /* Màu xanh nền header */
+            --card-bg: #ffffff;
+            --text-main: #333;
+            --text-sub: #666;
+            --shopee-bg: #f0faf2; /* Nền xanh nhạt Shopee */
+            --shopee-text: #27ae60;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Phần Header màu xanh phía trên */
+        .header-bg {
+            width: 100%;
+            height: 180px;
+            background-color: var(--header-color);
+            position: absolute;
+            top: 0;
+            z-index: 0;
+        }
+
+        /* Container chính (Cái card trắng) */
+        .container {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 480px;
+            margin-top: 100px; /* Đẩy xuống để avatar đè lên header */
+            padding: 0 15px;
+        }
+
+        .profile-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 0 20px 30px 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        /* Avatar */
+        .avatar-wrapper {
+            width: 100px;
+            height: 100px;
+            margin: -50px auto 15px auto; /* Margin âm để nổi lên trên */
+            border-radius: 50%;
+            background: #fff;
+            padding: 4px; /* Viền trắng bao quanh */
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .avatar {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: #eee;
+        }
+
+        .name {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #eee;
+            margin: 15px 0;
+            border: none;
+        }
+
+        .section-title {
+            text-align: left;
+            font-size: 14px;
+            font-weight: 600;
+            color: #444;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        /* Style chung cho các nút Link */
+        .link-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #fff;
+            padding: 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--text-main);
+            margin-bottom: 12px;
+            border: 1px solid #f0f0f0;
+            transition: all 0.2s ease;
+        }
+
+        .link-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border-color: #e0e0e0;
+        }
+
+        .link-content {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex: 1;
+        }
+
+        .link-icon {
+            font-size: 24px;
+            width: 30px;
+            text-align: center;
+        }
+
+        .link-text h3 {
+            font-size: 15px;
+            font-weight: 600;
+            margin-bottom: 2px;
+            text-align: left;
+        }
+
+        .link-text p {
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+
+        .arrow-icon {
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        /* Style riêng cho Shopee (như trong hình) */
+        .link-item.shopee {
+            background-color: var(--shopee-bg);
+            border: none;
+        }
+        
+        .link-item.shopee .link-text h3 {
+            color: var(--shopee-text);
+        }
+
+        .shopee-icon-img {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #999;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-bg"></div>
+
+    <div class="container">
+        <div class="profile-card">
+            <div class="avatar-wrapper">
+                <img src="./logo.jpg" alt="VPP Tân Bình Avatar" class="avatar">
+            </div>
+
+            <h1 class="name">VPP Tân Bình</h1>
+            
+            <hr class="divider">
+
+            <a href="https://vn.shp.ee/n1F7eT4" target="_blank" class="link-item shopee">
+                <div class="link-content">
+                    <div class="link-icon" style="color: #ee4d2d;">
+                       <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <div class="link-text">
+                        <h3>Shopee VPP Tân Bình</h3>
+                    </div>
+                </div>
+                <i class="fas fa-arrow-right arrow-icon"></i>
+            </a>
+
+            <div class="section-title">Tìm tôi trên</div>
+
+            <a href="https://www.tiktok.com/@vpp.tanbinh" target="_blank" class="link-item">
+                <div class="link-content">
+                    <div class="link-icon" style="color: #000;">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </div>
+                    <div class="link-text">
+                        <h3>TikTok</h3>
+                        <p>Theo dõi các video tiktok hướng dẫn lắp ghép</p>
+                    </div>
+                </div>
+                <i class="fas fa-arrow-right arrow-icon"></i>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61576421575893" target="_blank" class="link-item">
+                <div class="link-content">
+                    <div class="link-icon" style="color: #1877f2;">
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                    <div class="link-text">
+                        <h3>Facebook</h3>
+                        <p>Page chính thức VPP Tân Bình</p>
+                    </div>
+                </div>
+                <i class="fas fa-arrow-right arrow-icon"></i>
+            </a>
+
+        </div>
+        
+        <!-- <div class="footer">
+            © 2024 VPP Tân Bình
+        </div> -->
+    </div>
+
+</body>
+</html>
